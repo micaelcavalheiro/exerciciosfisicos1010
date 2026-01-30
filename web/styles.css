@@ -1,0 +1,217 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(68, 0, 255, 0.781);
+}
+
+.pagina {
+ 
+    display: none;
+    width: 100vw;
+    min-height: 200vh;   /* permite crescer */
+    padding: 40px;
+}
+
+.logo{
+width: 100px;
+height: 100px;
+margin: 40px;
+padding: -10px;
+}
+
+
+.pagina.ativa {
+    display: block;
+}
+
+.cabecalho {
+    margin: 10px;
+
+}
+
+.cabecalho button {
+    border: none;
+    border-radius: 8px;
+    padding: 5px 20px;
+    margin: 10px;
+    font-size: 10px;
+    cursor: pointer;
+    position: relative;
+    left: 400px;
+    color: rgb(255, 255, 255);
+    background-color: #000000a1
+}
+
+.cabecalho button:hover {
+    background-color: #000000;
+    transform: scale(1.05);
+} /*Efeito do mouse...*/
+    
+
+
+.cartaz{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 80px;     /* controla o quanto sobe */
+    right: 150px;   /* distância da direita */
+     padding: 4px;
+  border-radius: 12px;
+  background: linear-gradient(to right, rgb(0, 0, 0), rgb(54, 0, 248));
+}
+
+.escrita{
+
+   position: absolute;
+    top: 290px;     /* controla o quanto sobe */
+    right: 180px;  
+
+}
+
+.escrita2{
+
+  position: absolute;
+    top: 310px;     
+    right: 212px;
+
+
+}
+.inicio {
+    align-items: center;
+
+}
+
+.titulo,
+.subtitulo {
+    font-weight: 100px;
+    position: relative;
+    left: -20px;
+    top: -50px;
+    color: #000000;
+    border-radius: 10px;
+    
+}
+
+.corrida {
+
+    position: relative;
+    left: -10px;
+    top: -20px;
+
+}
+
+
+.altura {
+    width: 120px;
+    height: 125px;
+    
+      
+ padding: 4px;
+  border-radius: 12px;
+  background: linear-gradient(to right, rgb(0, 0, 0), rgb(4, 0, 255));
+}
+
+.fisico {
+
+    position: relative;
+    left: -30px;
+    top: -10px;
+    margin: 20px;
+
+}
+
+.mulher {
+    width: 120px;
+    height: 125px;
+  
+ padding: 4px;
+  border-radius: 12px;
+  background: linear-gradient(to right, rgb(255, 0, 255), black);
+}
+
+
+
+.escrita5 {
+ margin: 10px 10px 0 0 ;
+ padding: 10p;
+}
+
+
+
+
+.foto1{
+width: 120px;
+     padding: 4px;
+  border-radius: 12px;
+  background: linear-gradient(to right, rgb(17, 0, 255), black);
+}
+
+
+.foto2{
+width: 120px;
+height: 120px;
+     padding: 4px;
+  border-radius: 12px;
+  background: linear-gradient(to right, rgb(47, 0, 255), black);
+}
+
+.foto3{
+width: 120px;
+height: 120px;
+     padding: 4px;
+  border-radius: 12px;
+  background: linear-gradient(to right, rgb(38, 0, 255), black);
+}
+
+.fotos{
+margin: 15px;
+}
+
+.main{
+  font-weight: 100px;
+    position: relative;
+    left: -20px;
+    top: -50px;
+    color: #000000;
+    border-radius: 10px;
+    
+}
+
+.informacao{
+
+  font-weight: 100px;
+    position: relative;
+    left: -7px;
+    top: -40px;
+
+}
+
+/* ============================= */
+/* RESPONSIVIDADE DO CABEÇALHO */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cabecalho button {
+        position: static; /* não quebra o layout */
+        left: auto;
+        margin: 6px 0;
+        width: 100%;
+        max-width: 200px;
+        font-size: 14px;
+    }
+
+    .logo {
+        margin: 10px auto;
+    }
+}
